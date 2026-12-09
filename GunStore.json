@@ -1,4 +1,4 @@
 [
-    {"version": "1.0.1"},
-    {"notes": "Fixed a conflict with Seoul Smoke."}
+    {"version": "1.1.0"},
+    {"notes": "Added custom interior minimap."}
 ]
